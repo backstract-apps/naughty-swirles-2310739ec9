@@ -1,0 +1,18 @@
+psycopg2-binary
+pathlib
+clerk_backend_api
+fastapi_mcp
+sqlalchemy
+sqlalchemy-libsql
+pymysql
+authlib
+itsdangerous
+jinja2
+openai-agents
+twilio
+sendgrid
+beautifulsoup4
+duckduckgo-search
+# Cache dependencies
+httpx>=0.24.0
+redis>=4.0.0
